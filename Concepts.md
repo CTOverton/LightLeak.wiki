@@ -1,7 +1,7 @@
 ## Wolves
 <img width="1024" height="1024" alt="ChatGPT Image Apr 23, 2025 at 08_04_15 PM" src="https://github.com/user-attachments/assets/7e6b0396-4732-4514-8e8c-2ba722d187cc" />
 
-## Shadoes
+## Shadows
 <img width="1024" height="1024" alt="ChatGPT Image Apr 23, 2025 at 08_04_21 PM" src="https://github.com/user-attachments/assets/353de24b-5625-40fe-bb9f-ba802e7779f6" />
 
 ## Wanderer
