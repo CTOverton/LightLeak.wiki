@@ -26,23 +26,18 @@
 ### Base Exposure
 
 * When a player crosses into a shard, their **base becomes exposed** in that shard.
-* Other players can discover and interact with it (trade, co-op defense, PvP if enabled).
+* Other players can discover and interact with it (trade, co-op defense, PvP).
 * **Persistence rule:**
 
   * Base stays **so long as at least one player is present** in or near it.
-  * If no players are present, the base despawns and the area reverts to generated forest.
+  * If no players are present, the base **fades** and the area reverts to generated forest.
+  * If the player who own's the base dies, the base will **fade** causing players inside to be forced to leave
 
 ### PvP / Social Options
 
-* **Flags:** Players set permissions at their campfire.
-
-  * Trade (default ON).
-  * Co-op assist (default ON).
-  * PvP/raids (default OFF, opt-in).
-* **Raid-lite mechanics:**
-
-  * Day-only raids with shield HP (auto-repair after).
-  * Objectives over destruction (steal chest, capture banner).
+* Players can trade with other players
+* Players can steal items from other players
+* Players can kill other players, though causing their base to **fade**
 * **Co-op:** Players can help defend at night; get assist rewards.
 
 ---
@@ -60,7 +55,7 @@
 * **Base lifecycle in shard:**
 
   * Spawned when owner enters shard.
-  * **Persists only while at least one player is in/near it**; otherwise despawns and area reverts to generated forest.
+  * **Persists only while at least one player is in/near it**; otherwise **fades** and area reverts to generated forest.
 
 ---
 
@@ -100,15 +95,6 @@
 
 * **Daytime:** Players can join **Assistance Events** when raids trigger.
 * **Night:** When global night begins and players are pushed back, helpers can choose a friend/nearby call to defend *their* base instance. Ally cap 2–3.
-
----
-
-## Anti-Griefing Rules
-
-* PvP off by default.
-* Auto-repair prevents permanent loss.
-* No looting offline bases (ghost mode only allows trading/cosmetics).
-* Safe bubble around campfire to prevent spawn camping.
 
 ---
 
