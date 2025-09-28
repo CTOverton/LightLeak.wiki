@@ -1,6 +1,9 @@
 ## Wolves
 <img width="1024" height="1024" alt="ChatGPT Image Apr 23, 2025 at 08_04_15 PM" src="https://github.com/user-attachments/assets/7e6b0396-4732-4514-8e8c-2ba722d187cc" />
 
+## Wolves - Night variant
+<img width="1024" height="1024" alt="ChatGPT Image Sep 28, 2025 at 12_51_00 AM" src="https://github.com/user-attachments/assets/67caaa87-ec03-426a-be1a-63299a5e690d" />
+
 ## Shadows
 <img width="1024" height="1024" alt="ChatGPT Image Apr 23, 2025 at 08_04_21 PM" src="https://github.com/user-attachments/assets/353de24b-5625-40fe-bb9f-ba802e7779f6" />
 
@@ -21,4 +24,7 @@
 
 ## High tier soldiers
 <img width="1024" height="1024" alt="ChatGPT Image Sep 28, 2025 at 12_39_39 AM" src="https://github.com/user-attachments/assets/b8e76eb5-ff64-4c6d-8c40-586f47470fd5" />
+
+## High tier soldiers - Night variant
+<img width="1536" height="1024" alt="ChatGPT Image Sep 28, 2025 at 12_47_47 AM" src="https://github.com/user-attachments/assets/bfc586b1-4a28-46f5-b65b-2afef7d44c4e" />
 
