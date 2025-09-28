@@ -18,3 +18,7 @@
 
 ## City
 <img width="1536" height="1024" alt="ChatGPT Image Apr 23, 2025 at 08_05_01 PM" src="https://github.com/user-attachments/assets/8f770ce6-d830-448d-891e-8cc1e9c723f8" />
+
+## High tier soldiers
+<img width="1024" height="1024" alt="ChatGPT Image Sep 28, 2025 at 12_39_39 AM" src="https://github.com/user-attachments/assets/b8e76eb5-ff64-4c6d-8c40-586f47470fd5" />
+
