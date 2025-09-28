@@ -82,3 +82,41 @@ As dusk deepens, the air thickens with a purple weight. The trees creak though n
 **Excerpt**
 
 The campfire burns brighter with each wisp of light, its warmth stretching further into the clearing. Grass spreads where there was only dirt, flowers bloom where ash once lay. Yet the forest presses ever closer, shifting, changing, daring the wanderer to return. Somewhere in its endless twilight lie the fragments of truth—the relics of a world that was whole. To find them is to remember. To remember is to rebuild.
+
+---
+
+Original Input:
+
+Let's now talk about story. 
+
+To set the scene, here is the opening to our game for the player and the style we will write in:
+
+Eyes open to a dreary world, like waking from a dream in the middle of the night. A lone wanderer begins to stir, passed out on the ground as if tired from battles long forgotten. The clothes they possess, worn and few. The wanderer begins to stand nearly stumbling. In the dim moonlight all that can be made out are but a few trees and the ashes of a campfire. Drawing closer to the logs an object holdfast at its center. The dull light fashions the makes of a sword. Something isn’t right. How can there be light with no moon. How can there be a chill in the air with no breeze. How can every movement be heard with no sound to fill the void. The wanderer grabs the hilt as if by sheer will. They cannot let go as their vision fades, or is the light of the very world fading? All at once it as if everything rushed to the sword, all the light, the sound, the very essence of existence like an implosion. For a moment there is nothing, and then next a burst of light tears through the world like a shockwave. The very ground shaken and yet the Wanderer stands firm as wisps of energy swirl around the sword, the more that make contact with the blade the brighter it glows. Pulling the sword from the logs the blade teeming with light, a purple fire erupts from the ashes. The immediate world is brought to life, trees and flowers shown bright in the clearing. The blades dulls, only just. Far in the distance where the longest shadow meets its end, a pair of white lights greet the Wanderer and close.
+
+---
+
+The basic premise is, The player wakes into a metaphysical world unbeknownst to them. The world feels familiar yet something is... wrong. That core feeling is something we want to perpetuate as the theme of the game, familiar yet off. 
+
+The clearing is very normal, grass, trees, brush, seemingly daylight surrounded by dense forest trees. 
+
+The forest of twilight however is dark and gleams with purple hazy light. The player will stumble across enemies that at first seem worldly as well, enemies like wolves, hostile tribes of what seem like men in armor on horses but seem almost like shadows. 
+
+The unknown world lore the player will only experience towards the end game is that the universe was once normal and earthly, science reached a pinnacle while exploring technology in the realm of reality and with a disastrous event broke reality entirely. Time and space was shattered. 
+
+The player discovers a sword, a weapon but more than that, an anchor to reality. It fixes the player in the clearing to a pocket of space that is in essence stable. 
+
+The enemies that the player face are lost pieces of entities across time and space. Familiar animals like wolves, the tribesman that seem to come from times like medieval but also ancient greek/roman or even other time periods. And then there is the unfamiliar entities, tall creatures wielding staffs with disproportionate figures. One attribute seems to unify both the familiar and unfamiliar, where eyes should be or faces behind hoods, white light gleams through. As if physically bound to the forest of twilight yet their souls are not present, some other force moves them. 
+
+The concept of the enemies is that they too have been bouncing around time and reality and are struggling to capture some essence that will anchor them to an existence more stable. 
+
+Enemies have fragments of "light", the same energy of the player's sword. Defeating enemies, raiding their tribes or finding artifacts will collect wisps of light to the player's sword. The player will use this to power the campfire at their own base and further stabilize their area, increasing its size. 
+
+The goal of the player, though not yet known, is to find scattered pieces/artifacts in the forest that act as binding forces to a stable reality. In a way, the important artifacts help weave a story of existence and help reshape the broken reality the player is from. 
+
+This concept is why the forest is generated and different with each "day/night" cycle. The reality is going in and out of stability and collapsing which forces the players exploration habits and explains the ever changing nature of the world beyond. 
+
+As well, during the night or collapsing phase, the enemies drastically shift. Wolves becomes a larger more shadowy version of themselves they are much more dangerous and seem to possess more magic like abilities. Similarly, the tribes men gain new shapes and abilities as well. All the creatures in the forest shift with this phase to further show the broken reality. The creatures become less familiar and more abstract in nature.
+
+---
+
+These are just some of our initial concepts, can you help formulate these into dedicated sections and explain them with a few bullets for concept and then provide a story excerpt similar to the format and style of our opening?
