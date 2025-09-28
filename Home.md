@@ -1,5 +1,10 @@
 # Multiplayer Forest Survival Design Document
 
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/4684ea3e-b07d-4f9f-ba63-7d2dfb2df5d0" />
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/b0851193-5639-49ad-afad-c5d07bdd1bd0" />
+
+
 ## Core Loop
 
 * **Day:** Explore a perpetual-twilight forest for high-risk loot; encounter POIs (villages, dungeons, other players/bases). **Assistance Events** may trigger PvE raids on exposed bases, inviting co-op.
